@@ -75,7 +75,7 @@ void guess_the_key() {
     double max_mul;
     int shift;
     int i, j, k;
-    KEY[KEY_LENGTH];
+    KEY.resize(KEY_LENGTH);
     for (i = 0; i < KEY_LENGTH; i++) {
         double a[MAX_LETTERS] = {0};
 
